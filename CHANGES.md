@@ -1,5 +1,25 @@
 # Changes
 
+## 3.0.0
+
+### Breaking changes
+
+- [`5b7849c`](https://github.com/mochify-js/driver-webdriver/commit/5b7849c0eb7f5822075dd0ca6d2cb450597f430a)
+  Require a newer Node.js version. Upgrade Node.js before you install this release:
+  - Node.js 22: 22.23.4 or later
+  - Node.js 24: 24.22.1 or later
+  - Node.js 26: 26.12.1 or later
+  - Node.js 23 and 25 are no longer supported.
+
+### Changes
+
+- [`c4bbeb7`](https://github.com/mochify-js/driver-webdriver/commit/c4bbeb71c40c4d6f820e648c16109a4c21f61ed2)
+  Upgrade `webdriver` from 9 to 10.
+
+[All commits since 2.0.0](https://github.com/mochify-js/driver-webdriver/compare/v2.0.0...v3.0.0)
+
+_Released by Yashar Fakhari on 2026-12-22._
+
 ## 2.0.0
 
 - [`ebdea67`](https://github.com/mochify-js/driver-webdriver/commit/ebdea670924912f0706e07658a50b8607e6556af)
