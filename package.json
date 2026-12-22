@@ -69,8 +69,8 @@
     "!.*"
   ],
   "allowScripts": {
-    "edgedriver@6.3.0": true,
-    "es5-ext@0.10.64": true,
-    "geckodriver@6.1.1": true
+    "edgedriver": true,
+    "es5-ext": true,
+    "geckodriver": true
   }
 }
