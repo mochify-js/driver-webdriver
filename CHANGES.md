@@ -1,5 +1,7 @@
 # Changes
 
+Release notes for newer versions are in [GitHub Releases](https://github.com/mochify-js/driver-webdriver/releases).
+
 ## 3.0.0
 
 ### Breaking changes
